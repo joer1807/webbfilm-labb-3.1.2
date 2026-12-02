@@ -1,0 +1,45 @@
+/*grundinställingar för mobilen först */
+
+html {
+    font-size: 100%: /*1 rem = 16px*/
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0dddd;
+}       
+
+
+
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}       
+
+.nav {
+    font-size: 1rem;
+    background-color: #44b4af;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+/*media queries för större skärmar */
+@media (min-width: 768px) {
+    html {
+        font-size: 112.5%; /*1 rem = 18px*/
+    }
+    .nav {
+        font-size: 1.125rem;
+    }
+}
