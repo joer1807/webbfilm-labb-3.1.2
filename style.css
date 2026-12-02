@@ -1,33 +1,98 @@
 /*grundinställingar för mobilen först */
 
 html {
-    font-size: 100%: /*1 rem = 16px*/
+    font-size: 100%; /*1 rem = 16px*/
 }
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
     background-color: #e0dddd;
-}       
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
 
+main {
+    flex: 1;
+}
 
 
 .header {
-    background-color: #333;
+    background-color: rgb(103, 140, 92);
     color: #fff;
-    padding: 1rem;
+    padding: 0.3rem;
     text-align: center;
 }       
 
 .nav {
     font-size: 1rem;
-    background-color: #44b4af;
+   
     font-weight: bold;
     font-family: Arial, sans-serif;
+    text-align: center;
+}
+.nav ul {
+    list-style: none;
+    padding: 0;
 }
 
-.footer {
-    background-color: #333;
+.nav li {
+    display: inline-block;
+    margin: 0 1rem;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.titel {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.upper iframe {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto 2rem auto;
+}
+
+.video {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.lower {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    background-color:cadetblue
+}
+
+.box {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #bebbbe;
+}
+.subtitel {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color:black;
+}
+
+.last-part {
+    display:block;
+    background-color: rgb(103, 140, 92);
     color: #fff;
     padding: 1rem;
     text-align: center;
