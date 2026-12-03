@@ -75,13 +75,16 @@ main {
     align-items: center;
     text-align: center;
     padding: 1rem;
-    background-color:cadetblue
+    background-color:cadetblue;
+    gap: 2.5rem;
 }
 
 .box {
     max-width: 800px;
     margin: 0 auto;
     background-color: #bebbbe;
+    padding: 1.5rem;
+    border-radius: 8px;
 }
 .subtitel {
     font-size: 1.5rem;
