@@ -55,14 +55,14 @@ main {
 }
 
 .upper {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 1.5rem auto;
 }
 
 .upper iframe {
     display: block;
     width: 100%;
-    max-width: 800px;
+    max-width: 1000px;
     aspect-ratio: 16 / 9;
     margin: 0 auto 2rem auto;
 }
