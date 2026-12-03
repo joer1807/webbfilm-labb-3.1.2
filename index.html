@@ -5,124 +5,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Echo Från Förr</title>
-
     <link rel="stylesheet" href="style.css">
-<link rel="icon" href="images/favicon.png" type="image/png">
-
+    <link rel="icon" href="images/favicon.png" type="image/png">
 </head>
-
 
 <body>
 
     <header class="header">
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Huvudmeny">
             <ul>
-                <li><a href="index.html">Lab 3.1</a></li>
+                <li><a href="index.html" aria-current="page">Lab 3.1</a></li>
                 <li><a href="movies.html">Lab 3.2</a></li>
-
             </ul>
         </nav>
-
-
-
-
-
-
     </header>
 
     <main>
 
         <h1 class="titel">Echo Från Förr</h1>
 
-
         <section class="container upper">
-
             <iframe class="video" src="https://www.youtube.com/embed/tOWTo9q8Cz8?si=rHtNtX9raLPX3zTE"
-                title="YouTube video player" frameborder="0"
+                title="Video: Echo Från Förr"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
         </section>
 
         <section class="container lower">
             <div class="box">
-                <h2 class="subtitel">Om filmen </h2>
+                <h2 class="subtitel">Om filmen</h2>
                 <p class="text">Allt runtomkring oss har en historia, bara vi tar oss tid att lyssna. I den här filmen
                     utforskar jag hur dessa ting fungerar som tysta vittnen till både stora världshändelser och små,
                     personliga ögonblick. Genom bild och ljud vill jag väcka liv i föremålens bakgrund och visa att
                     historien inte bara finns i böcker, utan mitt ibland oss. Samtidigt väcks en avgörande fråga:
                     upprepar sig historien, eller tar vi faktiskt lärdom av våra misstag?</p>
-
             </div>
 
             <div class="box">
                 <h2 class="subtitel">Vilka slutsatser har du dragit av att genomföra uppgiften?</h2>
                 <p class="text">En viktig slutsats jag har dragit är att själva grundmaterialet behöver vara välgjort
                     från början för att ge bästa möjliga resultat vid publicering på webben. I efterhand hade jag gärna
-                    haft tillgång till utrustning med ännu bättre prestanda under inspelningen.
-                    <br>
-                    En annan lärdom kring hur man bäddar in video är att det är betydligt bättre att styra storleken i
+                    haft tillgång till utrustning med ännu bättre prestanda under inspelningen.</p>
+                <p class="text">En annan lärdom kring hur man bäddar in video är att det är betydligt bättre att styra storleken i
                     CSS med hjälp av aspect-ratio istället för att ange fasta mått direkt i HTML-koden. Samtidigt har
                     uppgiften visat hur avgörande en tydlig HTML-struktur och en noggrann CSS-syntax är för att layouten
-                    och designen runt videon ska fungera som tänkt på olika skärmar.
-                </p>
-
-
-
+                    och designen runt videon ska fungera som tänkt på olika skärmar.</p>
             </div>
 
             <div class="box">
-                <h2 class="subtitel">Vad har du använt för utrustning? </h2>
+                <h2 class="subtitel">Vad har du använt för utrustning?</h2>
                 <p class="text">Jag har använt en iPhone 17 för själva filminspelningen, och vid vissa scener tog jag
                     hjälp av ett stativ för att få stadigare klipp. Min startsida består av ett foto i JPG-format som är
                     taget med en systemkamera. Fotot har jag därefter redigerat i Photopea, där jag bland annat beskärde
-                    bilden (crop tool) och justerade färgmättnaden.
-                    <br>
-                    För att spela in mitt talmanus använde jag en enkel mikrofon. Därefter klippte jag ihop allt
+                    bilden (crop tool) och justerade färgmättnaden.</p>
+                <p class="text">För att spela in mitt talmanus använde jag en enkel mikrofon. Därefter klippte jag ihop allt
                     filmmaterial i redigeringsverktyget Clipchamp. När filmen var färdigklippt skapade jag en SRT-fil
                     med mitt talmanus och redigerade den i VS Code, för att sedan ladda upp den i YouTubes verktyg för
                     undertexter. Undertextfilen lästes in separat från filmklippen och synkades noggrant mot
-                    berättarrösten.
-                    <br>
-                    Som sista steg hämtade jag YouTubes inbäddningslänk och byggde upp webbsidan med HTML och CSS i VS
-                    Code för att publicera allt på webben.
-                </p>
+                    berättarrösten.</p>
+                <p class="text">Som sista steg hämtade jag YouTubes inbäddningslänk och byggde upp webbsidan med HTML och CSS i VS
+                    Code för att publicera allt på webben.</p>
             </div>
 
             <div class="box">
                 <h2 class="subtitel">Är den färdiga filmen tillgänglig?</h2>
-                <p class="text">Videon har en tydlig berättarröst på svenska samt en beskrivande titel och
-                    sammanfattning. För att göra den ännu mer tillgänglig för personer med nedsatt hörsel eller de som
-                    tittar utan ljud har jag även lagt till / kan jag lägga till undertexter (textning) i YouTube
-                    Studio, samt gett iframe-elementet en beskrivande title i HTML-koden för skärmläsare.
-                </p>
+                <p class="text">Videon har en tydlig berättarröst på svenska som beskriver vad som visas i bild, samt en beskrivande titel och
+                    sammanfattning. För att göra den tillgänglig för personer med nedsatt hörsel eller de som
+                    tittar utan ljud har jag även lagt till synkroniserade undertexter (textning via en SRT-fil) i YouTube
+                    Studio, samt gett iframe-elementet en beskrivande title i HTML-koden för skärmläsare.</p>
             </div>
 
         </section>
 
-
     </main>
 
-
     <footer class="last-part">
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Sidfotsmeny">
             <ul>
-                <li><a href="index.html">Lab 3.1</a></li>
+                <li><a href="index.html" aria-current="page">Lab 3.1</a></li>
                 <li><a href="movies.html">Lab 3.2</a></li>
-
             </ul>
         </nav>
 
         <p>© 2026 Webbvideo Johanna Lilja.</p>
     </footer>
 
-
-
 </body>
-
-
 
 </html>
