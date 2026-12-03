@@ -7,7 +7,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #e0dddd;
+    background-color: #f4f5f2;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -20,10 +20,23 @@ main {
 
 .header {
     background-color: rgb(103, 140, 92);
-    color: #fff;
+    color: #141e12;
     padding: 0.3rem;
     text-align: center;
 }       
+
+.nav a {
+    color: #141e12;
+    text-decoration: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover {
+    background-color: #141e12;
+    color: #f4f5f2;
+}
 
 .nav {
     font-size: 1rem;
@@ -42,10 +55,7 @@ main {
     margin: 0 1rem;
 }
 
-.nav a {
-    color: #fff;
-    text-decoration: none;
-}
+
 
 .titel {
     text-align: center;
@@ -75,14 +85,14 @@ main {
     align-items: center;
     text-align: center;
     padding: 1rem;
-    background-color:cadetblue;
+    background-color:rgb(116, 158, 140);
     gap: 2.5rem;
 }
 
 .box {
     max-width: 800px;
     margin: 0 auto;
-    background-color: #bebbbe;
+    background-color: #f9faf8;
     padding: 1.5rem;
     border-radius: 8px;
 }
@@ -91,13 +101,13 @@ main {
     text-align: justify;
     font-size: 1.5rem;
     line-height: 1.5;
-    color:black;
+    color:#1a1a1a;
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 }
 .subtitel {
     font-size: 1.5rem;
     margin-bottom: 1rem;
-    color:black;
+    color:#1a1a1a;
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 }
 
