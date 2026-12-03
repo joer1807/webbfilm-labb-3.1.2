@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lab 3.2 - Bakgrundsvideo</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
 </head>
 
 <body>
@@ -13,7 +14,7 @@
     <!-- Den levande bakgrundsfilmen -->
     <div class="video-background">
         <video autoplay muted loop playsinline>
-            <source src="videos/summermood.mp4" type="video/mp4">
+            <source src="videos/summer.mp4" type="video/mp4">
             Din webbläsare stöder inte videobakgrund.
         </video>
     </div>
@@ -28,8 +29,23 @@
     </header>
 
     <main class="content-overlay">
-        <h1 class="titel">Lab 3.2</h1>
-        <p>Här ligger texten ovanpå din rullande film.</p>
+        <h1 class="titel">Sommarkänsla</h1>
+      
+        <p class="sommartext">Det finns en alldeles särskild stillhet under de ljusa sommarkvällarna, när solen dröjer
+            sig kvar. Här stannar tiden upp för ett ögonblick. Ljuset silar genom björkarnas lövverk och kastar
+            dansande skuggor
+            över marken, medan dagen långsamt övergår i den där magiska skymningen som aldrig riktigt blir mörk. Det är
+            en påminnelse om att andas ut, låta axlarna sjunka och bara vara i stunden – precis här och nu..</p>
+
+        <p class="sommartext"> Bakgrundsvideon filmade jag helt utan stativ och var från början ca 25MB, vilket inte är
+            optimalt för all ladda upp på webben. Videon var filmad med 30FPS i 1080p. Jag valde att komprimera den i
+            handbrake med format H.264 och istället blev den 3MB.
+        </p>
+
+        <p class="sommartext"> Jag har även lagt till en overlay med en svag vit färg för att texten ska synas bättre
+            mot
+            bakgrunden. Laddade in den komprimerade MP4 filen i vs code och använde video-elementet med autoplay muted
+            loop playsinline. Style med CSS. </p>
     </main>
 
     <footer class="last-part">
