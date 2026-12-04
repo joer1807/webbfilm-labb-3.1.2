@@ -142,7 +142,9 @@ main {
 .content-overlay {
     color: #0a0a0a;
     text-align: center;
-    padding: 2rem;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    width: 100%;
 }
 
 .sommartext,
@@ -152,11 +154,10 @@ main {
     text-align: center;
     max-width: 65ch;
     line-height: 1.7;
-    margin-bottom: 1rem;
+    margin: 0 auto 1rem auto; /* Centrerar textblocket och ger marginaler */
     color: white;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
-
 .sommartext {
     font-size: 1.5rem;
 }
